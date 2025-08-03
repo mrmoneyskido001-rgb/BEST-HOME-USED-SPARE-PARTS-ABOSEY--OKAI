@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abosey Okai Spare Parts</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; }
+    header { background-color: #222; color: #fff; padding: 20px; text-align: center; }
+    h1 { margin: 0; }
+    nav { background: #333; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .container { padding: 20px; max-width: 1000px; margin: auto; }
+    .search-box { margin-bottom: 20px; text-align: center; }
+    input[type="text"] { padding: 10px; width: 80%; max-width: 500px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; }
+    .product { background: white; padding: 15px; margin: 10px 0; border-radius: 5px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+    .product h3 { margin-top: 0; }
+    .footer { text-align: center; padding: 20px; background: #222; color: white; }
+    .btn { background: green; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; }
+    .btn:hover { background: darkgreen; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Abosey Okai Spare Parts Online</h1>
+    <p>Your trusted source for genuine spare parts in Ghana</p>
+  </header>  <nav>
+    <a href="#">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#contact">Contact</a>
+  </nav>  <div class="container">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search for a part (e.g. bumper, engine seat, shaft)..." onkeyup="searchParts()" />
+    </div><section id="categories">
+  <h2>Top Categories</h2>
+  <div class="product">
+    <h3>Complete Front Absorbers</h3>
+    <p>High quality front shock absorbers for Toyota, Nissan, Hyundai, and more.</p>
+    <p><strong>Price:</strong> GHS 450</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Rear Absorbers</h3>
+    <p>Durable back shock absorbers for Matiz, Chevrolet, Kia, Benz, and others.</p>
+    <p><strong>Price:</strong> GHS 400</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Steering Rack</h3>
+    <p>Original steering racks available for Honda, Suzuki, Toyota, and more.</p>
+    <p><strong>Price:</strong> GHS 750</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Engine Mount (Seat)</h3>
+    <p>Reliable engine mounting for Hyundai, Kia, Nissan, and Benz.</p>
+    <p><strong>Price:</strong> GHS 200</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Front & Rear Bumpers</h3>
+    <p>Plastic and metal bumpers for Toyota, Chevrolet, and Honda vehicles.</p>
+    <p><strong>Price:</strong> GHS 300–600</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Boot Lids</h3>
+    <p>Solid boot covers for Hyundai, Benz, Matiz, and Suzuki.</p>
+    <p><strong>Price:</strong> GHS 500</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Car Doors</h3>
+    <p>Complete doors (front and rear) for all major brands: Toyota, Nissan, Kia, etc.</p>
+    <p><strong>Price:</strong> GHS 550–800</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Ball Joints</h3>
+    <p>Heavy-duty ball joints for smoother steering and suspension.</p>
+    <p><strong>Price:</strong> GHS 70</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Link Bars</h3>
+    <p>Stabilizer bars for Toyota, Nissan, Kia, and Honda vehicles.</p>
+    <p><strong>Price:</strong> GHS 90</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+  <div class="product">
+    <h3>Drive Shafts</h3>
+    <p>Front and rear shafts for Matiz, Suzuki, Hyundai, and more.</p>
+    <p><strong>Price:</strong> GHS 320</p>
+    <button class="btn" onclick="location.href='https://wa.me/233553845730'">Order via WhatsApp</button>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Phone/WhatsApp: <strong>+233 553 845 730</strong></p>
+  <p>📍 Location: Abosey Okai, Accra - Ghana</p>
+  <p>📧 Email: info@aboseyspares.com</p>
+</section>
+
+  </div>  <footer class="footer">
+    <p>&copy; 2025 Abosey Okai Spare Parts. All rights reserved.</p>
+  </footer>  <script>
+    function searchParts() {
+      let input = document.getElementById('searchInput').value.toLowerCase();
+      let products = document.getElementsByClassName('product');
+      for (let i = 0; i < products.length; i++) {
+        let text = products[i].innerText.toLowerCase();
+        products[i].style.display = text.includes(input) ? 'block' : 'none';
+      }
+    }
+  </script></body>
+</html>
